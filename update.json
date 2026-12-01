@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "packageName": "com.pqm.camera",
+  "apkName": "pqm-camera-v1.0.0.apk",
+  "sha256": "b87e0e741767693f498a43cd9a7963b92e225023e88530aaa08d480a36b39840",
+  "changelog": "Bản phát hành đầu tiên: camera offline-first, dấu kính mờ có bản đồ, GPS trung thực, thư viện, bản đồ ảnh và kiểm tra cập nhật."
+}
