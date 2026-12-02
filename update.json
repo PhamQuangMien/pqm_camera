@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "packageName": "com.pqm.camera",
-  "apkName": "pqm-camera-v1.0.1.apk",
-  "sha256": "7ef167a5396952a7f4261e580e08f8fd0e4c1a1b5590a40db04b37f69dda0238",
-  "changelog": "Giao diện 1.0.1: bản đồ mini tách riêng ở góc trên (trái/phải), vòng hướng nhìn camera, zoom nhanh 0.5x/1.0x/2x, bỏ màn hình Bản đồ ảnh, sắp xếp lại Cài đặt và nút Cập nhật tự tải rồi thông báo cài đặt."
+  "apkName": "pqm-camera-v1.0.2.apk",
+  "sha256": "cf5880f2c17554902eda158d998c1907d19e7d05b6fd6d2e55cc1e5bcfdbb530",
+  "changelog": "Bản vá 1.0.2: bỏ thông báo che nút chụp sau khi chụp, bỏ mục EXIF trong chi tiết ảnh, thêm la bàn hướng điện thoại, tự xin quyền vị trí và hiển thị trạng thái bản đồ mini khi chưa tải được, cập nhật logo ứng dụng."
 }
