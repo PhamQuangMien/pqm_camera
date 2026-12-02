@@ -5,9 +5,18 @@ bản đồ mini độc lập, theo phong cách kính mờ. Offline-first, khôn
 không quảng cáo.
 
 - Package: `com.pqm.camera`
-- Phiên bản: **1.0.1** (versionCode 2)
+- Phiên bản: **1.0.2** (versionCode 3)
 - Yêu cầu: Android 8.0+ (API 26)
 - Tải APK: [GitHub Releases](https://github.com/PhamQuangMien/pqm_camera/releases/latest)
+
+## Thay đổi 1.0.2
+
+- Bỏ snackbar “Đã lưu ảnh” sau khi chụp để không che nút chụp.
+- Bỏ mục Thông tin EXIF trong chi tiết ảnh.
+- Tự xin quyền vị trí; bản đồ mini hiển thị trạng thái (cần quyền/đang tìm GPS/đang tải) thay vì biến mất khi chưa có dữ liệu.
+- La bàn hướng điện thoại dùng cảm biến, không phụ thuộc bearing GPS.
+- Thêm công tắc Hiện bản đồ mini trong Cài đặt → Dấu ảnh.
+- Cập nhật logo ứng dụng từ `PQM_Camera_Icon.svg`.
 
 ## Thay đổi 1.0.1
 
@@ -22,14 +31,14 @@ không quảng cáo.
 
 ## Cài đặt
 
-1. Tải `pqm-camera-v1.0.1.apk` từ Releases.
+1. Tải `pqm-camera-v1.0.2.apk` từ Releases.
 2. Cho phép cài ứng dụng từ nguồn này và xác nhận với Android.
 3. Cấp quyền camera; quyền vị trí có thể bỏ qua (khi đó ảnh không có tọa độ).
 
-SHA-256 của APK 1.0.1:
+SHA-256 của APK 1.0.2:
 
 ```text
-7ef167a5396952a7f4261e580e08f8fd0e4c1a1b5590a40db04b37f69dda0238
+cf5880f2c17554902eda158d998c1907d19e7d05b6fd6d2e55cc1e5bcfdbb530
 ```
 
 ## Cập nhật
