@@ -18,6 +18,8 @@ bản đồ mini theo phong cách kính mờ. Offline-first, không tài khoản
   cỡ chữ, độ mờ, màu, vị trí, bố cục; preset và khôi phục mặc định.
 - Lưu ảnh gốc JPEG + EXIF và ảnh đóng dấu vào MediaStore; thư viện nhóm ngày,
   tìm kiếm, lọc, chia sẻ, xóa, tạo lại dấu.
+- **Bản đồ ảnh**: tab Bản đồ ghim mọi ảnh có tọa độ, cụm ghim, lọc ngày và mở
+  thẳng ảnh từ ghim; bản đồ mini trên ảnh dùng nhiều nguồn tile dự phòng.
 - GPS trung thực (không giả tọa độ), la bàn dùng cảm biến, bản đồ OpenStreetMap.
 
 ## Cập nhật
