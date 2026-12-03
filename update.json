@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "2.0.0",
   "packageName": "com.pqm.camera",
-  "apkName": "pqm-camera-v1.0.3.apk",
-  "sha256": "4ecceb07da53c8dc9f8462aac1f22fbed06239b281e57ee5a480c3822df1cb68",
-  "changelog": "Bản vá 1.0.3: khôi phục tab Bản đồ ảnh (ghim vị trí chụp, cụm ghim, lọc ngày, mở ảnh từ ghim), sửa bản đồ mini trên khung ngắm và ảnh chụp bằng nguồn tile dự phòng, tự tải bản đồ khi bấm chụp và tự thử lại khi mạng chưa sẵn sàng."
+  "apkName": "pqm-camera-v2.0.0.apk",
+  "sha256": "8ec3d73d1bdc6ce42c9e87d1e23e7bdf1f1bea37ff7c06b927acfaf2e02e95c1",
+  "changelog": "PQM Camera 2.0.0: hàng đợi chụp bền (không mất ảnh khi xoay máy hoặc process death), quản lý công việc và số thứ tự ảnh, watermark 2.0 với 4 mẫu và trường công việc/mã ảnh, chế độ offline nghiêm ngặt, cache bản đồ trên đĩa, xuất PDF/CSV/XLSX/KML/GeoJSON/ZIP, sao lưu và khôi phục qua SAF, giao diện 5 tab, R8 giảm APK khoảng 22%. Nâng cấp trực tiếp từ 1.0.3, giữ nguyên ảnh và dữ liệu."
 }

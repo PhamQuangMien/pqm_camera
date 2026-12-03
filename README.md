@@ -1,7 +1,8 @@
-# PQM Camera
+# PQM Camera 2.0
 
-Ứng dụng Android chụp ảnh hiện trường, đóng dấu thời gian, tọa độ GPS, địa chỉ và
-bản đồ mini theo phong cách kính mờ. Offline-first, không tài khoản, không quảng cáo.
+Ứng dụng Android chụp ảnh hiện trường chuyên nghiệp: đóng dấu thời gian, GPS,
+địa chỉ, bản đồ mini và công việc theo phong cách kính mờ. Offline-first, không
+tài khoản, không quảng cáo, không telemetry.
 
 ## Tải ứng dụng
 
@@ -10,28 +11,31 @@ bản đồ mini theo phong cách kính mờ. Offline-first, không tài khoản
 - Phiên bản, SHA-256 và ghi chú phát hành: xem GitHub Release hoặc
   [`update.json`](update.json).
 
-## Tính năng
+## Tính năng chính
 
-- CameraX: camera trước/sau, flash, hẹn giờ, tỷ lệ 4:3/16:9/1:1, lưới, zoom,
-  lấy nét, EV, nút âm lượng.
-- Dấu kính mờ: ngày giờ, địa chỉ, GPS, sai số, bản đồ mini; chỉnh kích thước,
-  cỡ chữ, độ mờ, màu, vị trí, bố cục; preset và khôi phục mặc định.
-- Lưu ảnh gốc JPEG + EXIF và ảnh đóng dấu vào MediaStore; thư viện nhóm ngày,
-  tìm kiếm, lọc, chia sẻ, xóa, tạo lại dấu.
-- **Bản đồ ảnh**: tab Bản đồ ghim mọi ảnh có tọa độ, cụm ghim, lọc ngày và mở
-  thẳng ảnh từ ghim; bản đồ mini trên ảnh dùng nhiều nguồn tile dự phòng.
-- GPS trung thực (không giả tọa độ), la bàn dùng cảm biến, bản đồ OpenStreetMap.
+- **Camera chuyên nghiệp:** camera trước/sau, flash, hẹn giờ, tỷ lệ 4:3/16:9/1:1,
+  lưới, zoom, lấy nét, EV, nút âm lượng; hàng đợi chụp bền, không mất ảnh khi
+  xoay máy hoặc ứng dụng bị đóng.
+- **Watermark 2.0:** 4 mẫu dấu (Kính tối giản, Kính bản đồ, Hiện trường chuyên
+  nghiệp, Dấu thời gian gọn), ngày/giờ riêng, công việc, số thứ tự, mã ảnh, múi
+  giờ, logo tùy chỉnh; preset import/export JSON.
+- **Công việc:** tạo/sửa/đóng/lưu trữ, chọn trước khi chụp, đánh số ảnh không
+  trùng, thống kê, lọc và xuất theo công việc.
+- **Bản đồ:** tab bản đồ ghim ảnh, cụm ghim, lọc ngày; bản đồ mini trên ảnh dùng
+  nhiều nguồn tile dự phòng và cache trên đĩa.
+- **Offline nghiêm ngặt:** chặn tile/geocoder qua mạng; ảnh, GPS và xuất dữ liệu
+  vẫn hoạt động.
+- **Xuất dữ liệu:** PDF báo cáo A4, CSV, XLSX, KML, GeoJSON, ZIP kèm manifest và
+  SHA-256; cảnh báo dữ liệu GPS.
+- **Sao lưu/khôi phục:** qua SAF, có manifest/checksum, merge theo UUID, không
+  ghi đè ảnh hiện có.
+- **Riêng tư:** ảnh và metadata chỉ nằm trên thiết bị; không tải ảnh lên máy chủ.
 
 ## Cập nhật
 
 Ứng dụng đọc `update.json` từ GitHub Releases, kiểm tra `versionCode`, package,
 SHA-256 và chứng chỉ ký trước khi mở trình cài xác nhận của Android. Không cài
 ngầm. Bản debug không nhận cập nhật.
-
-## Quyền riêng tư
-
-Ảnh và metadata chỉ nằm trên thiết bị; chia sẻ ảnh có GPS có thể lộ vị trí.
-Không telemetry, không quảng cáo, không tải ảnh lên máy chủ.
 
 ## Phạm vi repository
 
